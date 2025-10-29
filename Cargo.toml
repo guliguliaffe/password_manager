@@ -1,0 +1,9 @@
+[package]
+name = "password_manager"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ice = "0.3.0"
+iced = "0.13.1"
+rand = "0.9.2"
